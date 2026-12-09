@@ -1,0 +1,21 @@
+{
+  "name": "sass-one",
+  "owner": { "name": "SASS ONE", "url": "https://adielzainal.com" },
+  "metadata": { "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE: iklan video Meta dan lead generation B2B Malaysia.", "version": "1.0.0" },
+  "plugins": [
+    {
+      "name": "iklan-video-meta",
+      "source": "./plugins/iklan-video-meta",
+      "description": "Iklan video Meta (FB + IG): intake, 10 angle, skrip, storyboard, prompt AI, ad copy, pelan ujian dan semakan kualiti.",
+      "version": "1.0.0",
+      "category": "marketing"
+    },
+    {
+      "name": "lead-gen-master",
+      "source": "./plugins/lead-gen-master",
+      "description": "Lead generation B2B Malaysia: ICP, carian bersumber, gred A/B/C, database CSV dan laporan serahan.",
+      "version": "1.0.0",
+      "category": "sales"
+    }
+  ]
+}
