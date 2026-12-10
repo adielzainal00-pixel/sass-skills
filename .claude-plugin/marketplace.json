@@ -1,7 +1,13 @@
 {
   "name": "sass-one",
-  "owner": { "name": "SASS ONE", "url": "https://adielzainal.com" },
-  "metadata": { "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE: iklan video Meta dan lead generation B2B Malaysia.", "version": "1.0.0" },
+  "owner": {
+    "name": "SASS ONE",
+    "url": "https://adielzainal.com"
+  },
+  "metadata": {
+    "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE: iklan video Meta, lead generation B2B Malaysia dan balas komen Threads/IG.",
+    "version": "1.1.0"
+  },
   "plugins": [
     {
       "name": "iklan-video-meta",
@@ -16,6 +22,13 @@
       "description": "Lead generation B2B Malaysia: ICP, carian bersumber, gred A/B/C, database CSV dan laporan serahan.",
       "version": "1.0.0",
       "category": "sales"
+    },
+    {
+      "name": "balas-komen-kokom",
+      "source": "./plugins/balas-komen-kokom",
+      "description": "Balas komen Threads/IG gaya @mrkokom dalam BM: 16 templat, formula ikut jenis komen, 26 tips/hack dan peraturan keselamatan akaun.",
+      "version": "1.0.0",
+      "category": "marketing"
     }
   ]
 }

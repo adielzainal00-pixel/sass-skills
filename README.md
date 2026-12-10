@@ -6,6 +6,7 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 |---|---|
 | `iklan-video-meta` | Iklan video Facebook + Instagram: intake, 10 angle, skrip, storyboard, prompt AI, ad copy, pelan ujian |
 | `lead-gen-master` | Cari dan gred prospek B2B Malaysia, dengan sumber setiap lead, database CSV dan laporan |
+| `balas-komen-kokom` | Draf balasan komen Threads/IG gaya @mrkokom: templat ikut jenis komen, tips growth, peraturan keselamatan akaun |
 
 ## Pasang (app Claude / claude.ai)
 1. Settings → **Capabilities**: hidupkan **Create and edit files**. Untuk lead-gen, hidupkan juga **Web search**.
@@ -17,6 +18,7 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 claude plugin marketplace add <link repo ini>
 claude plugin install iklan-video-meta@sass-one
 claude plugin install lead-gen-master@sass-one
+claude plugin install balas-komen-kokom@sass-one
 ```
 
 ## Cuba
