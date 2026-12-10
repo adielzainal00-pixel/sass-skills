@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE: iklan video Meta, lead generation B2B Malaysia dan balas komen Threads/IG.",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   "plugins": [
     {
@@ -26,8 +26,8 @@
     {
       "name": "balas-komen-kokom",
       "source": "./plugins/balas-komen-kokom",
-      "description": "Balas komen Threads/IG gaya @mrkokom dalam BM: 16 templat, formula ikut jenis komen, 26 tips/hack dan peraturan keselamatan akaun.",
-      "version": "1.0.0",
+      "description": "Balas komen Threads/IG gaya @mrkokom dalam BM, plus tips dan hack edit video dengan Claude/AI (tiru animasi frame demi frame, stack tool percuma).",
+      "version": "1.1.0",
       "category": "marketing"
     }
   ]

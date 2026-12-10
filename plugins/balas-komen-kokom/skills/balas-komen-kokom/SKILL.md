@@ -1,6 +1,6 @@
 ---
 name: balas-komen-kokom
-description: Tulis balasan komen Threads/Instagram dalam Bahasa Melayu ikut corak @mrkokom (85 reply diaudit). Guna bila pengguna tampal komen dan minta draf reply, minta idea "reply jadi post", self-reply CTA bawah post sendiri, atau jawapan untuk post orang yang cari kursus AI. Hasilnya draf sahaja; pengguna taip dan hantar sendiri.
+description: Tulis balasan komen Threads/Instagram dalam Bahasa Melayu ikut corak @mrkokom (85 reply diaudit). Guna bila pengguna tampal komen dan minta draf reply, minta idea "reply jadi post", self-reply CTA bawah post sendiri, atau jawapan untuk post orang yang cari kursus AI. Hasilnya draf sahaja; pengguna taip dan hantar sendiri. Guna juga bila pengguna minta tips, trik atau hack edit video dengan Claude atau AI (cara tiru animasi video rujukan, analisis frame demi frame, komen ikut cap masa, stack tool percuma seperti FFmpeg, Remotion, HyperFrames, EffectCraft, VectorCraft, CapCut, Google Flow, HappyWan), tips AI agent atau growth Threads, walaupun mereka tak sebut "kokom".
 ---
 
 # Balas komen gaya @mrkokom
@@ -17,7 +17,7 @@ Akaun Meta boleh dikunci kerana automasi. Skill ini hanya **menulis draf**.
 - Jangan mesej pukal orang yang tak komen.
 - Pengkritik: balas sekali dengan humor, kemudian berhenti. Jangan berdebat.
 
-## Cara guna
+## Cara guna (balas komen)
 
 1. Baca komen. Tentukan jenisnya ikut jadual **1.2 Formula** dalam `references/TEMPLAT-REPLY.md` (A hingga N).
 2. Pilih templat 1-16 dalam fail yang sama. Isi tempat kosong dengan fakta yang betul; semak tool dan harga, jangan teka.
@@ -25,6 +25,14 @@ Akaun Meta boleh dikunci kerana automasi. Skill ini hanya **menulis draf**.
 4. Beri 2-3 pilihan draf yang berbeza supaya pengguna boleh pilih dan tak berulang.
 5. Bila soalannya bagus dan ramai yang tanya, cadangkan **reply jadi post** (templat 13) dengan keyword CTA.
 6. Kalau maklumat pengguna belum ada (nama produk, keyword, link laman), tanya sekali sebelum menulis templat 12 dan 16.
+
+## Mod tips edit video (tanpa komen)
+
+Bila pengguna minta tips edit video, tiru animasi atau belajar AI (bukan balas komen):
+1. Buka `references/TIPS-HACK.md`. Bahagian A (1-8) untuk video dan motion, D (14-15) untuk AI agent dan belajar AI, E untuk growth.
+2. Pilih tips yang padan dengan soalan, kemudian tukar jadi langkah kerja bernombor yang boleh terus diikut (contoh: beri link rujukan, minta analisis frame demi frame, komen ikut saat sampai sama).
+3. Untuk tiru video rujukan, beri juga contoh komen "pengarah cerewet" ikut cap masa (tips 2).
+4. Sebut tool yang percuma dahulu; tool berbayar hanya bila perlu, dengan amaran harga.
 
 ## Fail
 
