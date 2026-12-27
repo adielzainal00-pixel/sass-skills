@@ -13,6 +13,9 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 | [`skill-wajib-cuba`](plugins/skill-wajib-cuba/skills/skill-wajib-cuba/SKILL.md) | 10 skill Claude yang berbaloi dicuba: apa ia buat, cara pasang, semakan keselamatan, dan 5 mod cuba terus tanpa pasang |
 | [`gaya-kerja-boris`](plugins/gaya-kerja-boris/skills/gaya-kerja-boris/SKILL.md) | 12 tips pencipta Claude Code: audit cara anda guna Claude, naik taraf prompt, skill verify, fail prinsip, routine |
 
+## Pasang semua sekali gus
+Salin mesej dalam [PASANG-SEMUA.md](PASANG-SEMUA.md) dan tampal dalam Claude Code. Ia akan tambah marketplace, pasang atau kemas kini setiap skill, dan tunjuk apa yang berjaya.
+
 ## Pasang (app Claude / claude.ai)
 1. Settings → **Capabilities**: hidupkan **Create and edit files**. Untuk lead-gen, hidupkan juga **Web search**.
 2. Settings → **Plugins** → **Add** → **Add marketplace**.
