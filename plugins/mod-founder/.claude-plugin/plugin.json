@@ -1,0 +1,9 @@
+{
+  "name": "mod-founder",
+  "description": "Mod Founder: Claude berfikir macam founder berpengalaman untuk keputusan bisnes. 1 arahan aktivasi dan 5 prompt (uji model bisnes, celah pesaing, keputusan sukar, duit yang terlepas, tapis calon pekerja), dengan semakan jujur, etika dan undang-undang kerja Malaysia.",
+  "version": "1.0.0",
+  "author": {
+    "name": "SASS ONE",
+    "url": "https://adielzainal.com"
+  }
+}

@@ -9,6 +9,7 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 | `balas-komen-kokom` | Draf balasan komen Threads/IG gaya @mrkokom: templat ikut jenis komen, tips growth, peraturan keselamatan akaun |
 | [`rakan-fikir`](plugins/rakan-fikir/skills/rakan-fikir/SKILL.md) | 10 mod untuk menguji idea, membuat keputusan, merancang dan belajar |
 | [`repo-ganti-langganan`](plugins/repo-ganti-langganan/skills/repo-ganti-langganan/SKILL.md) | Cari repo GitHub percuma untuk ganti langganan app berbayar, dengan semakan lesen, status dan kos |
+| [`mod-founder`](plugins/mod-founder/skills/mod-founder/SKILL.md) | Claude berfikir macam founder berpengalaman: uji model bisnes, celah pesaing, keputusan sukar, duit yang terlepas, tapis calon pekerja |
 | [`skill-wajib-cuba`](plugins/skill-wajib-cuba/skills/skill-wajib-cuba/SKILL.md) | 10 skill Claude yang berbaloi dicuba: apa ia buat, cara pasang, semakan keselamatan, dan 5 mod cuba terus tanpa pasang |
 
 ## Pasang (app Claude / claude.ai)
@@ -25,6 +26,7 @@ claude plugin install balas-komen-kokom@sass-one
 claude plugin install rakan-fikir@sass-one
 claude plugin install repo-ganti-langganan@sass-one
 claude plugin install skill-wajib-cuba@sass-one
+claude plugin install mod-founder@sass-one
 ```
 
 ## Cuba
@@ -76,5 +78,23 @@ Tanya ikut masalah anda. Contoh:
 - "Guna mod E. Saya nak jadikan cara saya balas DM pelanggan sebagai skill."
 
 Skill ini akan cadangkan 1 hingga 3 skill, semak repo asal, dan beri arahan pasang ikut tempat anda guna Claude. Untuk 5 skill (i-have-adhd, prompt-master, unslop, planning-with-files, skill-creator), Claude boleh terus guna idea terasnya sebagai mod A hingga E tanpa pasang apa-apa. Senarai asal daripada karusel TikTok @ariffgrayson (Dis 2026).
+
+## Cara guna Mod Founder
+
+Jika marketplace sudah ditambah, jalankan `claude plugin marketplace update sass-one` dahulu, kemudian pasang `mod-founder@sass-one` dan mulakan sesi baharu. Dalam app Claude, kemas kini marketplace sass-one di Settings → Plugins dan pasang skill ini.
+
+Tulis **Mod Founder [nombor]. [Situasi anda].** Jika tak pasti nombor, terangkan masalah sahaja.
+
+| Mod | Contoh arahan |
+|---|---|
+| 1 · Uji model bisnes | Mod Founder 1. Saya buat setup Meta Ads RM297 sekali bayar untuk kedai kecil, pelanggan dari Threads. |
+| 2 · Celah pesaing | Mod Founder 2. Pesaing utama saya agensi X di Shah Alam. Pasaran saya kedai makan di Selangor. |
+| 3 · Keputusan sukar | Mod Founder 3. Patut saya naikkan harga pakej dari RM177 ke RM247 bulan depan? |
+| 4 · Duit yang terlepas | Mod Founder 4. Saya jual ebook RM97 dan pakej RM177 kepada pemilik bisnes kecil. |
+| 5 · Tapis calon pekerja | Mod Founder 5. Saya nak ambil editor video sambilan untuk agensi. |
+
+Setiap jawapan bermula dengan "Ini yang saya betul-betul akan buat:", diikuti trade-off, risiko dan satu ujian untuk minggu ini. Nak Claude sentiasa berfikir begini? Tanya "Mod Founder aktivasi" dan simpan teks yang diberi dalam tetapan keutamaan peribadi atau arahan projek. Untuk ChatGPT atau Gemini, salin prompt dari [PROMPT-SALIN.md](plugins/mod-founder/skills/mod-founder/references/PROMPT-SALIN.md).
+
+"Founder Thinking Mode" bukan butang dalam Claude, cuma gaya prompt. Asal daripada karusel Instagram @bizschool.id (Dis 2026).
 
 Benchmark dan contoh dalam skill adalah rujukan, bukan janji hasil. © SASS ONE · adielzainal.com
