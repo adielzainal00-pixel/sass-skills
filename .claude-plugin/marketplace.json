@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE untuk iklan video Meta, prospek B2B, komen media sosial, pemikiran strategik, alternatif percuma kepada langganan app panduan skill Claude yang berbaloi dipasang dan prompt Mod Founder untuk keputusan bisnes serta 12 tips Boris Cherny untuk hasil terbaik dengan Claude Code.",
-    "version": "1.7.0"
+    "version": "1.7.1"
   },
   "plugins": [
     {
@@ -34,7 +34,7 @@
       "name": "rakan-fikir",
       "source": "./plugins/rakan-fikir",
       "description": "10 cara menggunakan AI untuk menguji idea, merancang dari sasaran, menilai pilihan, mencari peluang, belajar dan membina rutin.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "category": "productivity"
     },
     {

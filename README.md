@@ -54,6 +54,8 @@ Tulis **Guna Rakan Fikir, mod [nombor]. [Situasi aku]. [Hasil yang aku mahu]. [H
 | 9 · Pengajaran daripada bahan | Mod 9. Daripada transkrip yang aku lampirkan, apa yang boleh aku cuba di kedai esok? |
 | 10 · Penasihat strategi | Mod 10. Aku ada 20 pertanyaan seminggu tapi satu jualan sahaja. Pilih tiga tindakan seterusnya. |
 
+Nama asal Inggeris dari post @longliveai pun boleh, contoh “Ruthless Critic: aku nak naikkan harga Setup Siap Meta Ads ke RM497.” Prompt asal yang anda tampal dari post itu akan dipadankan dengan mod yang sama dan dijawab dalam BM.
+
 Untuk gunakan dalam ChatGPT tanpa plugin Claude, muat turun [SKILL.md](https://raw.githubusercontent.com/adielzainal00-pixel/sass-skills/main/plugins/rakan-fikir/skills/rakan-fikir/SKILL.md), lampirkan dalam chat dan tulis “Ikut panduan dalam fail ini” bersama arahan di atas.
 
 ## Cara guna Repo Ganti Langganan
