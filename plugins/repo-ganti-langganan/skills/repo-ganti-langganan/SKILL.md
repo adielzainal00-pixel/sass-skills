@@ -42,6 +42,7 @@ Pilih satu format ikut permintaan:
   - **Guna tool untuk hasilkan kerja** (rakam video, jana audio, tulis deck untuk klien): MIT dan Apache-2.0 bebas. AGPL biasanya tidak terjejas selagi kod tidak diubah dan tidak ditawarkan kepada orang lain sebagai perisian atau servis dalam talian.
   - **Jadikan tool itu servis** (pasang untuk klien, host untuk orang lain guna, atau ubah kod dan jual): baca lesen penuh dahulu. AGPL mewajibkan kod yang diubah dikongsi.
   - **Lesen "NOASSERTION", tersuai atau tiada:** baca fail LICENSE sebelum guna untuk apa-apa kerja klien.
+  - **Model AI ada lesen sendiri.** Untuk tool yang muat turun model (suara, imej, LLM), semak lesen model juga, bukan lesen app sahaja. Model berlabel NC atau non-commercial tidak boleh diguna untuk kerja klien berbayar.
 
 ## Kesilapan biasa
 

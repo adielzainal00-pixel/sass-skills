@@ -41,7 +41,7 @@
       "name": "repo-ganti-langganan",
       "source": "./plugins/repo-ganti-langganan",
       "description": "Repo GitHub percuma untuk ganti langganan app berbayar: katalog 10 repo, semakan 6 perkara (lesen, status, privasi, kos) dan panduan pasang mudah.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity"
     }
   ]

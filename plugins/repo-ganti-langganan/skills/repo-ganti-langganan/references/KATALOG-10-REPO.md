@@ -7,7 +7,7 @@ Senarai dan huraian ikut post Threads @dede.wrnto (Dis 2026). Bintang, lesen dan
 | # | Repo | Ganti apa | Lesen (GitHub) | Bintang (27 Dis 2026) |
 |---|---|---|---|---|
 | 1 | Freefall | OpenAI Skydive (agent suara yang klik dan taip di skrin) | MIT | ~44.7rb |
-| 2 | VoiceStudio | ElevenLabs (klon suara, dubbing, audiobook) | AGPL-3.0 | ~136rb |
+| 2 | VoiceStudio | ElevenLabs (klon suara, dubbing, audiobook) | App AGPL-3.0; model lalai bukan komersial | ~136rb |
 | 3 | OpenWhispr | Wispr Flow (cakap jadi teks) | MIT | ~14.2rb |
 | 4 | Cap | Loom (rakam skrin + kamera, kongsi link) | Tidak jelas (NOASSERTION), baca fail lesen | ~27.2rb |
 | 5 | anarlog | Granola (nota mesyuarat AI tanpa bot) | MIT | ~14.7rb |
@@ -32,8 +32,9 @@ Semua 10 repo aktif (ada kemas kini dalam minggu 20 hingga 27 Dis 2026) dan tiad
 - **Repo:** github.com/debpalash/VoiceStudio · laman: voicestudio.sh
 - **Apa:** Klon suara, reka suara, dubbing video, transkripsi dan audiobook dalam 646 bahasa. Semua jalan di laptop sendiri, jadi rakaman suara tidak dimuat naik.
 - **Ganti:** ElevenLabs.
-- **Amaran:** Lesen AGPL-3.0. Jika anda ubah kod dan tawarkan sebagai servis kepada orang lain, anda perlu kongsi kod tersebut. Guna sendiri untuk hasilkan audio biasanya tidak terjejas, tapi baca lesen sebelum guna untuk servis berbayar. Klon suara hanya dengan izin.
-- **Perlu:** laptop yang agak kuat (repo sebut CUDA dan MLX, iaitu GPU Nvidia atau cip Apple).
+- **Amaran lesen (penting untuk kerja klien):** App berlesen AGPL-3.0, tapi model suara ada lesen sendiri. Menurut README dan inventori model repo (disemak 27 Dis 2026), model lalai OmniVoice ialah CC-BY-NC (bukan komersial), dan tiada model dalam senarai yang disahkan untuk kegunaan komersial lagi. Jadi untuk voice over iklan klien berbayar, VoiceStudio belum sesuai; guna perkhidmatan berbayar yang beri lesen komersial (contoh ElevenLabs Starter ke atas). Untuk ujian dalaman atau projek bukan komersial, boleh cuba. Klon suara hanya dengan izin.
+- **Cloud:** Ada imej Docker (CPU, NVIDIA CUDA, AMD ROCm). Tanpa GPU ia boleh jalan, tapi menurut docs repo 10 hingga 50 kali lebih lambat. Mesin rujukan mereka ada RAM 16 GB.
+- **Perlu:** sebaiknya GPU Nvidia atau cip Apple. Boleh jalan dengan CPU sahaja, tapi sangat perlahan.
 - **Untuk bisnes kecil:** suara latar video iklan dan konten, dubbing ke bahasa lain.
 
 ### 3. OpenWhispr

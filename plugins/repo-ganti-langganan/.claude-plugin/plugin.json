@@ -1,7 +1,7 @@
 {
   "name": "repo-ganti-langganan",
   "description": "Cari repo GitHub percuma (open source) untuk ganti langganan app berbayar: katalog 10 repo (Freefall, VoiceStudio, OpenWhispr, Cap, anarlog, jcode, reverse-api-engineer, PaperOrchestra, hire-your-mck, fastsh), semakan 6 perkara sebelum pasang, dan panduan pasang untuk orang bukan teknikal.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "SASS ONE",
     "url": "https://adielzainal.com"
