@@ -5,8 +5,8 @@
     "url": "https://adielzainal.com"
   },
   "metadata": {
-    "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE untuk iklan video Meta, prospek B2B, komen media sosial, pemikiran strategik dan alternatif percuma kepada langganan app.",
-    "version": "1.4.0"
+    "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE untuk iklan video Meta, prospek B2B, komen media sosial, pemikiran strategik, alternatif percuma kepada langganan app dan panduan skill Claude yang berbaloi dipasang.",
+    "version": "1.5.0"
   },
   "plugins": [
     {
@@ -42,6 +42,13 @@
       "source": "./plugins/repo-ganti-langganan",
       "description": "Repo GitHub percuma untuk ganti langganan app berbayar: katalog 10 repo, semakan 6 perkara (lesen, status, privasi, kos) dan panduan pasang mudah.",
       "version": "1.0.1",
+      "category": "productivity"
+    },
+    {
+      "name": "skill-wajib-cuba",
+      "source": "./plugins/skill-wajib-cuba",
+      "description": "10 skill Claude yang berbaloi dicuba: apa setiap satu buat, cara pasang di Claude Code dan app Claude, semakan keselamatan, dan 5 mod yang boleh dicuba terus tanpa pasang.",
+      "version": "1.0.0",
       "category": "productivity"
     }
   ]

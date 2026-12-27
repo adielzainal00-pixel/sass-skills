@@ -9,6 +9,7 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 | `balas-komen-kokom` | Draf balasan komen Threads/IG gaya @mrkokom: templat ikut jenis komen, tips growth, peraturan keselamatan akaun |
 | [`rakan-fikir`](plugins/rakan-fikir/skills/rakan-fikir/SKILL.md) | 10 mod untuk menguji idea, membuat keputusan, merancang dan belajar |
 | [`repo-ganti-langganan`](plugins/repo-ganti-langganan/skills/repo-ganti-langganan/SKILL.md) | Cari repo GitHub percuma untuk ganti langganan app berbayar, dengan semakan lesen, status dan kos |
+| [`skill-wajib-cuba`](plugins/skill-wajib-cuba/skills/skill-wajib-cuba/SKILL.md) | 10 skill Claude yang berbaloi dicuba: apa ia buat, cara pasang, semakan keselamatan, dan 5 mod cuba terus tanpa pasang |
 
 ## Pasang (app Claude / claude.ai)
 1. Settings → **Capabilities**: hidupkan **Create and edit files**. Untuk lead-gen, hidupkan juga **Web search**.
@@ -23,6 +24,7 @@ claude plugin install lead-gen-master@sass-one
 claude plugin install balas-komen-kokom@sass-one
 claude plugin install rakan-fikir@sass-one
 claude plugin install repo-ganti-langganan@sass-one
+claude plugin install skill-wajib-cuba@sass-one
 ```
 
 ## Cuba
@@ -61,5 +63,18 @@ Tulis apa yang anda bayar sekarang atau kerja yang anda mahu buat. Contoh:
 - "Senaraikan 10 repo ganti langganan, yang mana sesuai untuk agensi iklan kecil?"
 
 Skill ini akan cadangkan repo, semak 6 perkara (repo asal, masih dijaga, lesen, sistem, privasi, kos sebenar), kemudian tulis langkah pasang dalam BM mudah. Senarai asal daripada post Threads @dede.wrnto (Dis 2026).
+
+## Cara guna Skill Wajib Cuba
+
+Jika marketplace sudah ditambah, jalankan `claude plugin marketplace update sass-one` dahulu, kemudian pasang `skill-wajib-cuba@sass-one` dan mulakan sesi baharu. Dalam app Claude, kemas kini marketplace sass-one di Settings → Plugins dan pasang skill ini.
+
+Tanya ikut masalah anda. Contoh:
+- "Skill Claude apa yang patut saya pasang? Saya guna app Claude untuk bisnes, bukan coding."
+- "Jawapan Claude selalu panjang sangat. Ada skill untuk jawab terus?"
+- "Guna mod B. Tulis prompt Midjourney untuk gambar produk kek coklat."
+- "Guna mod C. Website klien saya nampak macam template AI, tolong audit."
+- "Guna mod E. Saya nak jadikan cara saya balas DM pelanggan sebagai skill."
+
+Skill ini akan cadangkan 1 hingga 3 skill, semak repo asal, dan beri arahan pasang ikut tempat anda guna Claude. Untuk 5 skill (i-have-adhd, prompt-master, unslop, planning-with-files, skill-creator), Claude boleh terus guna idea terasnya sebagai mod A hingga E tanpa pasang apa-apa. Senarai asal daripada karusel TikTok @ariffgrayson (Dis 2026).
 
 Benchmark dan contoh dalam skill adalah rujukan, bukan janji hasil. © SASS ONE · adielzainal.com
