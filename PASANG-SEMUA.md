@@ -36,11 +36,11 @@ Kalau marketplace dah ada, baris pertama akan beri amaran. Itu tak apa, teruskan
 |---|---|---|
 | `iklan-video-meta` | Iklan video FB/IG dari brief hingga skrip, storyboard dan ad copy | "Saya ada kedai kek di Kajang, nak iklan video IG untuk dapat order WhatsApp." |
 | `lead-gen-master` | Cari prospek B2B Malaysia, gred A/B/C, simpan dalam CSV | "Cari 10 klinik gigi di Shah Alam." |
-| `balas-komen-kokom` | Balas komen Threads/IG gaya santai, plus tips edit video dengan AI | "Balas komen ni: 'berapa harga setup iklan?'" |
+| `balas-komen-kokom` | Balas komen Threads/IG gaya santai, plus tips edit video dengan AI | "Draf reply untuk komen ni: berapa harga setup iklan?" |
 | `rakan-fikir` | 10 mod untuk uji idea, banding pilihan, rancang dan belajar | "Ruthless Critic: saya nak naikkan harga Setup Siap Meta Ads ke RM497." |
 | `repo-ganti-langganan` | Cari repo GitHub percuma ganti app berbayar, semak lesen dan kos | "Saya bayar Loom tiap bulan, guna Windows. Ada repo percuma ganti?" |
 | `skill-wajib-cuba` | 10 skill Claude yang berbaloi dicuba, dan 5 mod cuba terus | "Guna mod E. Jadikan cara saya balas DM pelanggan sebagai skill." |
-| `mod-founder` | Claude fikir macam founder: uji model bisnes, keputusan sukar | "Mod founder: patut ke saya ambil pekerja pertama bulan depan?" |
+| `mod-founder` | Claude fikir macam founder: uji model bisnes, keputusan sukar | "Mod Founder 3. Patut saya naikkan harga pakej dari RM177 ke RM247 bulan depan?" |
 | `gaya-kerja-boris` | 12 tips pencipta Claude Code, audit cara anda guna Claude | "Audit cara saya guna Claude Code dan cadang 3 perubahan." |
 
 Butiran setiap skill ada dalam [README](README.md).
