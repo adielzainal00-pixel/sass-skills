@@ -11,6 +11,7 @@ Marketplace skill Claude oleh SASS ONE. Tambah sekali, dapat semua skill, dan ve
 | [`repo-ganti-langganan`](plugins/repo-ganti-langganan/skills/repo-ganti-langganan/SKILL.md) | Cari repo GitHub percuma untuk ganti langganan app berbayar, dengan semakan lesen, status dan kos |
 | [`mod-founder`](plugins/mod-founder/skills/mod-founder/SKILL.md) | Claude berfikir macam founder berpengalaman: uji model bisnes, celah pesaing, keputusan sukar, duit yang terlepas, tapis calon pekerja |
 | [`skill-wajib-cuba`](plugins/skill-wajib-cuba/skills/skill-wajib-cuba/SKILL.md) | 10 skill Claude yang berbaloi dicuba: apa ia buat, cara pasang, semakan keselamatan, dan 5 mod cuba terus tanpa pasang |
+| [`gaya-kerja-boris`](plugins/gaya-kerja-boris/skills/gaya-kerja-boris/SKILL.md) | 12 tips pencipta Claude Code: audit cara anda guna Claude, naik taraf prompt, skill verify, fail prinsip, routine |
 
 ## Pasang (app Claude / claude.ai)
 1. Settings → **Capabilities**: hidupkan **Create and edit files**. Untuk lead-gen, hidupkan juga **Web search**.
@@ -27,6 +28,7 @@ claude plugin install rakan-fikir@sass-one
 claude plugin install repo-ganti-langganan@sass-one
 claude plugin install skill-wajib-cuba@sass-one
 claude plugin install mod-founder@sass-one
+claude plugin install gaya-kerja-boris@sass-one
 ```
 
 ## Cuba
@@ -96,5 +98,19 @@ Tulis **Mod Founder [nombor]. [Situasi anda].** Jika tak pasti nombor, terangkan
 Setiap jawapan bermula dengan "Ini yang saya betul-betul akan buat:", diikuti trade-off, risiko dan satu ujian untuk minggu ini. Nak Claude sentiasa berfikir begini? Tanya "Mod Founder aktivasi" dan simpan teks yang diberi dalam tetapan keutamaan peribadi atau arahan projek. Untuk ChatGPT atau Gemini, salin prompt dari [PROMPT-SALIN.md](plugins/mod-founder/skills/mod-founder/references/PROMPT-SALIN.md).
 
 "Founder Thinking Mode" bukan butang dalam Claude, cuma gaya prompt. Asal daripada karusel Instagram @bizschool.id (Dis 2026).
+
+## Cara guna Gaya Kerja Boris
+
+Jika marketplace sudah ditambah, jalankan `claude plugin marketplace update sass-one` dahulu, kemudian pasang `gaya-kerja-boris@sass-one` dan mulakan sesi baharu. Dalam app Claude, kemas kini marketplace sass-one di Settings → Plugins dan pasang skill ini.
+
+| Mod | Contoh arahan |
+|---|---|
+| Audit | Guna gaya kerja Boris, audit cara saya guna Claude Code. Saya buat laporan iklan dan website klien. |
+| Naik taraf prompt | Gaya kerja Boris, baiki prompt ni: "tulis caption Threads tentang automasi". |
+| Verify | Gaya kerja Boris mod verify. Buat skill verify untuk repo website adielzainal.com. |
+| Prinsip | Gaya kerja Boris mod prinsip. Tulis PRINSIP.md untuk SASS ONE. |
+| Satu tip | Terangkan tip Boris nombor 12 untuk bisnes saya. |
+
+Kebanyakan tip ialah ciri Claude Code (Projects, cloud, auto mode, `/code-review`). Skill ini beri versi setara untuk app Claude biasa. Asal daripada karusel Instagram @evolving.ai yang menyalin thread X @bcherny (Dis 2026).
 
 Benchmark dan contoh dalam skill adalah rujukan, bukan janji hasil. © SASS ONE · adielzainal.com

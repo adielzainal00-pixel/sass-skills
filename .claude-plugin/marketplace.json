@@ -5,8 +5,8 @@
     "url": "https://adielzainal.com"
   },
   "metadata": {
-    "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE untuk iklan video Meta, prospek B2B, komen media sosial, pemikiran strategik, alternatif percuma kepada langganan app panduan skill Claude yang berbaloi dipasang dan prompt Mod Founder untuk keputusan bisnes.",
-    "version": "1.6.0"
+    "description": "Skill Claude dalam Bahasa Melayu oleh SASS ONE untuk iklan video Meta, prospek B2B, komen media sosial, pemikiran strategik, alternatif percuma kepada langganan app panduan skill Claude yang berbaloi dipasang dan prompt Mod Founder untuk keputusan bisnes serta 12 tips Boris Cherny untuk hasil terbaik dengan Claude Code.",
+    "version": "1.7.0"
   },
   "plugins": [
     {
@@ -55,6 +55,13 @@
       "name": "mod-founder",
       "source": "./plugins/mod-founder",
       "description": "Mod Founder: Claude berfikir macam founder berpengalaman. 1 arahan aktivasi dan 5 prompt bisnes (uji model, celah pesaing, keputusan sukar, duit yang terlepas, tapis calon pekerja) dengan semakan jujur dan etika.",
+      "version": "1.0.0",
+      "category": "productivity"
+    },
+    {
+      "name": "gaya-kerja-boris",
+      "source": "./plugins/gaya-kerja-boris",
+      "description": "12 tips Boris Cherny (pencipta Claude Code): Projects, cloud, auto mode, verify, routines, prompt matlamat, MCP, fail prinsip, review automatik, sasaran boleh diukur, artifact penerangan, minta kerja lebih besar. Dengan audit setup, naik taraf prompt dan templat.",
       "version": "1.0.0",
       "category": "productivity"
     }
